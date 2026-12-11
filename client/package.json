@@ -9,14 +9,13 @@
     "@material-ui/core": "^4.9.3",
     "@material-ui/icons": "^4.9.1",
     "@material-ui/lab": "^4.0.0-alpha.43",
-    "@testing-library/jest-dom": "^4.2.4",
+    "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^9.4.0",
     "@testing-library/user-event": "^7.2.1",
-    "axios": "^0.21.1",
+    "axios": "^1.22.0",
     "bootstrap": "^4.4.1",
     "moment": "^2.29.4",
-    "node-sass": "^7.0.0",
-    "query-string": "^6.11.0",
+    "query-string": "^10.0.1",
     "react": "^16.12.0",
     "react-bootstrap": "^1.0.0-beta.16",
     "react-collapsed": "^2.2.3",
@@ -29,20 +28,16 @@
     "react-player": "^1.15.2",
     "react-redux": "^7.2.0",
     "react-router-dom": "^5.1.2",
-    "react-scripts": "^5.0.1",
     "redux": "^4.0.5",
     "redux-devtools-extension": "^2.13.8",
     "redux-thunk": "^2.3.0",
-    "uuid": "^3.4.0"
+    "sass": "^1.109.0",
+    "uuid": "^14.0.3"
   },
   "scripts": {
-    "start": "PORT=1234 react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "browserslist": {
     "production": [
@@ -56,5 +51,8 @@
       "last 1 safari version"
     ]
   },
-  "proxy": "http://localhost:9999"
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
 }

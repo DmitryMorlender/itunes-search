@@ -1,5 +1,7 @@
 # itunes-search
 
+Requires Node.js 20.19 or newer.
+
 Run the following commands
 
 ```

@@ -95,8 +95,8 @@ router.delete('/:user_id', auth, async (req, res) => {
   try {
     const { params } = req;
 
-    await Search.findByIdAndDelete({ _id: mongoose.Types.ObjectId(params.user_id) });
-    const removedUser = await User.findOneAndDelete({ _id: mongoose.Types.ObjectId(params.user_id) });
+    await Search.findByIdAndDelete(new mongoose.Types.ObjectId(params.user_id));
+    const removedUser = await User.findByIdAndDelete(new mongoose.Types.ObjectId(params.user_id));
 
     return res.json({ removedUser });
   } catch (error) {

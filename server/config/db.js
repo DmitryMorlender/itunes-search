@@ -5,8 +5,7 @@ const db = config.get('mongoURI');
 
 const connectDB = async () => {
   try {
-    // useNewUrlParser: true , useCreateIndex: true - disables deprecation error in console
-    await mongoos.connect(db, { useNewUrlParser: true, useCreateIndex: true, useFindAndModify: false });
+    await mongoos.connect(db);
     console.log('mongoDB connected');
   } catch (error) {
     console.error(error.message);

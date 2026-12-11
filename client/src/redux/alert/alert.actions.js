@@ -1,8 +1,8 @@
-import uuid from 'uuid';
+import { v4 as uuidv4 } from 'uuid';
 import AlertActionTypes from './alert.types';
 
 export const setAlert = (title, msg, type, timeout = 5000) => dispatch => {
-  const id = uuid.v4();
+  const id = uuidv4();
   dispatch({
     type: AlertActionTypes.SET_ALERT,
     payload: {

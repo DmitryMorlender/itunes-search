@@ -28,7 +28,7 @@ router.get('/', [populateUser, updateSearches], async (req, res) => {
 router.get('/top-searches', auth, async (req, res) => {
   try {
     const topSearches = await Search.aggregate([
-      { $match: { _id: mongoose.Types.ObjectId(req.user.id) } },
+      { $match: { _id: new mongoose.Types.ObjectId(req.user.id) } },
       {
         $project: {
           _id: 0,
